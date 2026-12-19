@@ -1,0 +1,72 @@
+*{
+    margin: 0%;
+}
+header{
+    background-color:whitesmoke;
+    height: 80px;
+
+}
+.nav-container{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 10px;
+}
+header h3{
+    color: rgb(27, 2, 2);
+    font-family:cursive;
+    font-size: 30px;
+    padding-top: 10px;
+}
+span{
+    color:#8c0d4f;
+}
+.search-bar {
+    display: flex;
+    align-items: center;
+    width: 450px;
+    height: 50px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-left: 80px;
+    margin-top: 5px;
+    
+
+}
+
+
+.search-bar input {
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-bar .fa-solid {
+    width: 65px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #8c0d4f;
+    color: #ccc;
+}
+ .icons{
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    float: right;
+    font-size: 17px;
+ }
+ li{
+    list-style: none;
+ }
+ .icon-item{
+    font-size: 20px;
+
+ }
